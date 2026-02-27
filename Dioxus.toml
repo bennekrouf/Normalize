@@ -1,0 +1,13 @@
+[application]
+name = "Normalize"
+default_platform = "mobile"
+
+[mobile]
+title = "Normalize"
+bundle_identifier = "com.mayorana.normalize"
+
+[android]
+min_sdk_version = 24
+
+[web.app]
+title = "Normalize"

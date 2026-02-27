@@ -1,0 +1,13 @@
+[package]
+name = "image-standardisation"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+base64 = "0.22.1"
+dioxus = { version = "0.6", features = ["desktop", "mobile", "router"] }
+opencv = "0.98.1"
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = "1.0.149"
+tracing = "0.1"
+tracing-subscriber = "0.3.22"
